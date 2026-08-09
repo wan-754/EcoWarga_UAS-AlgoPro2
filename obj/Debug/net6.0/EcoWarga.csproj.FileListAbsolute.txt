@@ -1,0 +1,14 @@
+C:\Users\User\Downloads\EcoWarga\bin\Debug\net6.0\EcoWarga.exe
+C:\Users\User\Downloads\EcoWarga\bin\Debug\net6.0\EcoWarga.deps.json
+C:\Users\User\Downloads\EcoWarga\bin\Debug\net6.0\EcoWarga.runtimeconfig.json
+C:\Users\User\Downloads\EcoWarga\bin\Debug\net6.0\EcoWarga.dll
+C:\Users\User\Downloads\EcoWarga\bin\Debug\net6.0\EcoWarga.pdb
+C:\Users\User\Downloads\EcoWarga\obj\Debug\net6.0\EcoWarga.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\User\Downloads\EcoWarga\obj\Debug\net6.0\EcoWarga.AssemblyInfoInputs.cache
+C:\Users\User\Downloads\EcoWarga\obj\Debug\net6.0\EcoWarga.AssemblyInfo.cs
+C:\Users\User\Downloads\EcoWarga\obj\Debug\net6.0\EcoWarga.csproj.CoreCompileInputs.cache
+C:\Users\User\Downloads\EcoWarga\obj\Debug\net6.0\EcoWarga.dll
+C:\Users\User\Downloads\EcoWarga\obj\Debug\net6.0\refint\EcoWarga.dll
+C:\Users\User\Downloads\EcoWarga\obj\Debug\net6.0\EcoWarga.pdb
+C:\Users\User\Downloads\EcoWarga\obj\Debug\net6.0\EcoWarga.genruntimeconfig.cache
+C:\Users\User\Downloads\EcoWarga\obj\Debug\net6.0\ref\EcoWarga.dll

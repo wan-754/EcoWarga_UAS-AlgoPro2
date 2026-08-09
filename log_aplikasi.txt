@@ -1,0 +1,13 @@
+[2026-08-09 22:49:01] [INFO] Aplikasi EcoWarga dijalankan.
+[2026-08-09 22:49:36] [INFO] Nasabah baru ditambahkan: n001 - sofwan
+[2026-08-09 22:49:56] [INFO] Nasabah baru ditambahkan: n002 - daanii
+[2026-08-09 22:50:23] [INFO] Setoran langsung dicatat: TRX0001 - n001 - Plastik 2 kg
+[2026-08-09 22:51:00] [ERROR] ArgumentException: Nasabah dengan ID 'n003' tidak ditemukan.
+[2026-08-09 22:51:37] [ERROR] MinimumPenjemputanException: Penjemputan rumah membutuhkan berat minimum 2 kg. Berat yang diajukan: 1.5 kg.
+[2026-08-09 22:51:56] [INFO] Penjemputan rumah dicatat: TRX0003 - n002 - Plastik 3 kg
+[2026-08-09 22:53:29] [INFO] Status layanan TRX0001 diubah menjadi Diproses
+[2026-08-09 22:53:54] [INFO] Data transaksi disimpan ke file 'data_transaksi.csv' (2 baris).
+[2026-08-09 22:54:39] [INFO] Aplikasi EcoWarga ditutup dengan aman oleh pengguna.
+[2026-08-09 22:54:52] [INFO] Aplikasi EcoWarga dijalankan.
+[2026-08-10 00:59:49] [INFO] Data berhasil dibaca kembali dari file 'data_transaksi.csv' (2 baris).
+[2026-08-10 01:03:10] [INFO] Aplikasi EcoWarga ditutup dengan aman oleh pengguna.
